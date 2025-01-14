@@ -1,4 +1,4 @@
-sour# Projekt na zaliczenie z przedmiotu PIPR w semestrze zimowym 2024 - Shogi - Wiktor Trawiński
+#Projekt na zaliczenie z przedmiotu PIPR w semestrze zimowym 2024 - Shogi - Wiktor Trawiński
 
 ## Cel:
 Zaimplementowanie aplikacji pozwalającej na turowe rozegranie między dwoma graczami rozgrywki w japońskie szachy Shogi.
